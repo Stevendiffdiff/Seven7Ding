@@ -11,6 +11,9 @@ const pages = {
 };
 
 document.addEventListener('DOMContentLoaded', async () => {
+    // The blog viewer shares this script but initializes itself separately.
+    if (!document.getElementById('app')) return;
+
     try {
         // Check URL parameters for page navigation
         const urlParams = new URLSearchParams(window.location.search);

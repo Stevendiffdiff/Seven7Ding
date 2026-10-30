@@ -2,15 +2,15 @@
   "basic": {
     "name_en": "Seven Ding",
     "name_zh": "丁嘉乐",
-    "title": "Undergraduate Student at Fudan University",
+    "title": "PhD Student at the Hong Kong University of Science and Technology",
     "avatar": "assets/images/avatar_2.jpg",
-    "email": "22307140024@m.fudan.edu.cn",
-    "location": "Shanghai, China",
-    "introduction": "Hi there, welcome to my personal place! Besides checking my 📑biography and ⚙️projects, you can also see my ☀️🌙insights and ideas (which might be unrestrained...) here. Feel free to reach out via email!"
+    "email": "jdingav@connect.ust.hk",
+    "location": "Hong Kong, China",
+    "introduction": "Hi there. Besides checking my 📑biography and ⚙️projects, you can also see my ☀️🌙insights and ideas (which might be unrestrained...) here~"
   },
   
   "social": {
     "github": "https://github.com/seven-7-ding",
-    "scholar": "https://scholar.google.com/citations?user=zBR5Qk4AAAAJ&hl"
+    "scholar": "https://scholar.google.com/citations?hl=en&user=rYJLG3QAAAAJ"
   }
 }
